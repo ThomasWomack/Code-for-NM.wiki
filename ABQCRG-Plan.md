@@ -36,11 +36,10 @@ In completing each task, document the following:
 - Additional tasks which you discovered you needed to do.
 ## Phase 1 <a name="p1"></a>
 ### Environment Setup and Development Process <a name="process_p1"></a>
-- [ ] Decide on place to manage documentation. Procure, and make verify that developers have access.
-- [ ] Decide on place to organize and tracke work tasks. Procure, and verify that developers have access.
-- [ ] Aquire place to put code. Verify that developers have access
-- [ ] Aquire dev environment for publishing Wordpress site during development. Verify that developers have access.
-- [x] (JJ) Aquire place to collaborate on diagrams.
+- [ ] Set up boards and pages in Github for documentation, work tracking and Guidelines.
+- [ ] Onboard developers. Notify them via Slack. Give permissions to interested developers.
+- [ ] Access dev environment for publishing Wordpress site during development. Give interested developers appropriate level of access.
+- [ ] Aquire place to collaborate on diagrams.
 ### Printable sheet/card <a name="card_p1"></a>
 - [ ] Make sheet with shortcut information more friendly, so it can be printed directly from Google Sheets.
 - [ ] Review with card users.
