@@ -1,6 +1,6 @@
 # Plan for the Albuquerque Coordinated Resource Guide
 
-[Documentation](#documentation)
+[Documentation](#documentation)<br>
 [Phase 1](#p1)
 - [Environment Setup and Development Process](#process_p1)
 - [Printable sheet/card](#card_p1)
